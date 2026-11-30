@@ -12,3 +12,4 @@ This is where I store my solutions, organized by topic. Each problem is its own 
 | 271 | [Encode and Decode Strings](https://neetcode.io/problems/string-encode-and-decode) | Arrays & Hashing | Medium |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Arrays & Hashing | Medium |
 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Arrays & Hashing | Medium |
+| 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Arrays & Hashing | Medium |
