@@ -14,3 +14,4 @@ This is where I store my solutions, organized by topic. Each problem is its own 
 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Arrays & Hashing | Medium |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Arrays & Hashing | Medium |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Two Pointers | Easy |
+| 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Two Pointers | Medium |
