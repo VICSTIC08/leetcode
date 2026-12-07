@@ -1,20 +1,8 @@
 """
 242. Valid Anagram | Easy | Arrays & Hashing
-Pattern: counting with a dict {letter: count}
-Insight: anagrams = same letters with the same counts; count both strings, compare the dicts
-Time: O(n), Space: O(1)   (only 26 lowercase letters, so each dict is capped at 26 keys)
-Other approaches: sort both and compare, O(n log n) time / O(n) space; for each letter, search t and cross it out, O(n²)
-
-Mistakes:
-- looped with range(len(s)), which gives indices 0, 1, 2, not letters
-- checked `x not in s` (the string) instead of the dict
-- used one shared count variable; each letter needs its own count, stored in the dict
-
-Notes:
-- counting pattern: if ch not in d → d[ch] = 1, else d[ch] += 1
-- `for x in thing` gives what's inside it; use range() only when you need indices
-- check len(s) != len(t) first for a quick False
-- two dicts compare equal with == if they have the same keys and values
+Pattern: counting dict {letter: count}, compare the two
+Time O(n), Space O(1)   (26 letters max)
+Watch: for ch in s gives letters; range(len(s)) gives indices
 """
 
 class Solution:

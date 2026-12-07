@@ -1,27 +1,9 @@
 """
 238. Product of Array Except Self | Medium | Arrays & Hashing
-Pattern: prefix and suffix products (left pass, right pass)
-Insight: answer[i] = (product of everything left of i) x (product of everything right of i); build each side in one pass
-Time: O(n), Space: O(n)   (three sequential loops add up to 3n; left and right lists hold n each)
-Other approaches: brute force, multiply everything except i for each i, O(n^2);
-                  total product / nums[i], O(n) but division is banned and it crashes on 0;
-                  O(1) extra space follow-up: store left products straight in the answer, then sweep right with a
-                  running product s (see the follow-up below)
-
-Mistakes:
-- first wrote the division version: banned by the problem, crashes when nums has a 0, and / gives floats
-- tried to compute left and right in one loop; going left to right you haven't seen the right side yet,
-  so it needs separate passes
-- unsure whether the loops nest: they run one after another (sequential = add, not multiply)
-
-Notes:
-- left[i] = left[i-1] * nums[i-1]    (product to my left = neighbour's left product x neighbour)
-- right[i] = right[i+1] * nums[i+1]  (mirror image)
-- start both at 1: the "empty product" (nothing to multiply) is 1, like an empty sum is 0
-- [1] * n is safe for numbers; only [[]] * n is the shared-list trap
-- range(n - 2, -1, -1) walks backwards and stops BEFORE -1, so index 0 is included
-- follow-up trick: ans[i] = p BEFORE p *= nums[i]; storing first leaves "self" out
-  (same order as Two Sum's check-before-store)
+Pattern: prefix products x suffix products, two separate passes
+Key: left[i] = left[i-1] * nums[i-1], both start at 1; follow-up keeps left in the answer for O(1) space
+Time O(n), Space O(n)
+Watch: no division; range(n - 2, -1, -1) to reach index 0
 """
 
 
