@@ -1,26 +1,9 @@
 """
 42. Trapping Rain Water | Hard | Two Pointers
-Pattern: prefix max + suffix max (same shape as Product of Array Except Self, with max instead of *)
-Insight: water above bar i = min(tallest bar on its left, tallest on its right) - height[i];
-         include the bar itself in both maxes so the result is never negative (no if needed)
-Time: O(n), Space: O(n)   (three passes; two extra lists of length n)
-Other approaches: brute force, max(height[:i + 1]) and max(height[i:]) for every i, O(n^2);
-                  two pointers with running left_max / right_max, move the side with the smaller max,
-                  O(n) time and O(1) space (see the follow-up below)
-
-Mistakes:
-- first plan compared the maxes with the index instead of height[i] (values vs indices)
-- looped `for x in height` (values) when the left/right question needs the index i
-- [] * len(height) is still empty; use [0] * len(height)
-- first rule only covered "new bar is taller"; max(left_max[i - 1], height[i]) also carries the old max forward
-- range(1, len(height) - 1) skipped the last index (range stops BEFORE its end value)
-- used max instead of min for the water level: the SHORTER wall caps the water (same as Container)
-
-Notes:
-- height[:i + 1] = start up to and including i; height[i:] = i to the end
-- left_max[0] = height[0], then for i in range(1, n): left_max[i] = max(left_max[i - 1], height[i])
-- right_max[-1] = height[-1], then for i in range(n - 2, -1, -1): right_max[i] = max(right_max[i + 1], height[i])
-- break a Hard into one small question first: "how much water sits on ONE bar?"
+Pattern: prefix max + suffix max (Product of Array, with max)
+Key: water on bar i = min(left_max[i], right_max[i]) - height[i]
+Time O(n), Space O(n)   (two-pointer follow-up is O(1) space)
+Watch: [0] * n, not [] * n; min, not max (the shorter wall caps the water)
 """
 
 
