@@ -19,7 +19,7 @@ class Solution:
             else:
                 counts[s[right]] += 1
 
-            while (right - left + 1) - max(counts.values()) > k:  
+            while (right - left + 1) - max(counts.values()) > k:  # too many changes
                 counts[s[left]] -= 1
                 left += 1
 
