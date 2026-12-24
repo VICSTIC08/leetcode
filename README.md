@@ -22,3 +22,4 @@
 | 567 | [Permutation in String](https://leetcode.com/problems/permutation-in-string/) | Sliding Window | Medium |
 | 76 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | Sliding Window | Hard |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Stack | Easy |
+| 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Stack | Medium |
