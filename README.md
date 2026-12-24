@@ -23,3 +23,4 @@
 | 76 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | Sliding Window | Hard |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Stack | Easy |
 | 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Stack | Medium |
+| 150 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Stack | Medium |
