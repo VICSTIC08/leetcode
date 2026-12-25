@@ -25,3 +25,4 @@
 | 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Stack | Medium |
 | 150 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Stack | Medium |
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Stack | Medium |
+| 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Stack | Medium |
