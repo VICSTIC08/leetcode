@@ -29,3 +29,4 @@
 | 853 | [Car Fleet](https://leetcode.com/problems/car-fleet/) | Stack | Medium |
 | 84 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Stack | Hard |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Binary Search | Easy |
+| 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Binary Search | Medium |
