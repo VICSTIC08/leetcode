@@ -27,3 +27,4 @@
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Stack | Medium |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Stack | Medium |
 | 853 | [Car Fleet](https://leetcode.com/problems/car-fleet/) | Stack | Medium |
+| 84 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Stack | Hard |
