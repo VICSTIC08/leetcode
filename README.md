@@ -40,3 +40,4 @@
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Linked List | Medium |
 | 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Linked List | Medium |
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Linked List | Medium |
+| 146 | [LRU Cache](https://leetcode.com/problems/lru-cache/) | Linked List | Medium |
